@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Markdown Editor Updates</title>
+    <link>https://github.com/ronicayu/ronicayu.github.io/releases</link>
+    <description>Signed and notarized Markdown Editor updates. Items are added only after verification.</description>
+    <language>en</language>
+    <item>
+      <title>Markdown Editor 0.1.3-hotfix.1</title>
+      <pubDate>Sun, 20 Dec 2026 05:01:53 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.3</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ronicayu/ronicayu.github.io/releases/download/markdown-editor-v0.1.3-hotfix.1/Markdown-Editor-0.1.3-hotfix.1-universal-macos-installer-notarized.dmg" length="8325621" type="application/x-apple-diskimage" sparkle:version="0.1.3.1" sparkle:shortVersionString="0.1.3-hotfix.1" sparkle:edSignature="1kE0BABosghSw4FI2+RlBgixKTse5ehYwMQ5XXnvp7f97ogwGEtnEEOntTfGHyicHZqlc5KdgU8rARBW1ZqGDQ=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 4t0mp/MwoTWxApluQGQyvH2G+7fCSxbrmgEIJ3qpiedVD1bXxrgA459OCFg9k2s7L4VWpz27HHpMOkXrSKL8Ag==
+length: 1315
+-->
