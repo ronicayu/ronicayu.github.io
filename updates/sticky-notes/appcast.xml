@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Sticky Notes Updates</title>
+    <link>https://github.com/ronicayu/ronicayu.github.io/releases</link>
+    <description>Signed Sticky Notes updates.</description>
+    <language>en</language>
+    <item>
+      <title>Sticky Notes 0.12.1</title>
+      <pubDate>Sun, 20 Dec 2026 05:08:06 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ronicayu/ronicayu.github.io/releases/download/sticky-notes-v0.12.1/StickyNotes-0.12.1.dmg" length="2851122" type="application/x-apple-diskimage" sparkle:version="177" sparkle:shortVersionString="0.12.1" sparkle:edSignature="Q1vbznbk2O128Sz+dlW+0q2d8IOFoJe2P0Xgz/s8VFn+6xXZtwNWWggbgp4+To2jwBhpDRMECtaDOQrop9soCQ=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 5rvWmAmiiq8d5NutyLdG/0Esp/2iHnZEZ3qHozb7YINFiew+p4aRyq8Nida2csdCNdar8FGmECRD6aFoU4BLCA==
+length: 1172
+-->
