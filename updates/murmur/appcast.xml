@@ -7,6 +7,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Murmur updates.</description>
     <language>en</language>
     <item>
+      <title>Murmur 0.5.4</title>
+      <pubDate>Sun, 20 Dec 2026 07:23:12 +0000</pubDate>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ronicayu/ronicayu.github.io/releases/download/murmur-v0.5.4/Murmur-0.5.4.dmg" length="27710612" type="application/x-apple-diskimage" sparkle:version="0.5.4" sparkle:shortVersionString="0.5.4" sparkle:edSignature="Rg2reSAydAi9mgjQUpPFmM59KG8PgBN/K/K662rjdW2s0/muatkDRx+MPn6yb1xQcY80HWpuh6G2WypyUTNoCQ=="></enclosure>
+    </item>
+    <item>
       <title>Murmur 0.5.3</title>
       <pubDate>Sun, 20 Dec 2026 04:55:01 +0000</pubDate>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -14,6 +20,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UkY813ScybW5IrTFpsAriyZKploF2MyGemg5NPgKTOb3AuOPnmZtYnrxlnZ4eExo7bgJSUC0NWKJ4UMA31OGCA==
-length: 1130
+edSignature: bpq5bMqEFXdfN78V+UTI1aYZbhn0lmiZZv33XLufAEoHO5jgiDPiQl1bnILTW1a1QILVRWRzNKeBtqQsx9npDg==
+length: 1673
 -->
