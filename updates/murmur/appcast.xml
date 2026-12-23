@@ -7,11 +7,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Murmur updates.</description>
     <language>en</language>
     <item>
-      <title>Murmur 0.6.1-beta.1</title>
-      <pubDate>Wed, 23 Dec 2026 08:18:34 +0000</pubDate>
+      <title>Murmur 0.6.1</title>
+      <pubDate>Wed, 23 Dec 2026 10:42:38 +0000</pubDate>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <enclosure url="https://github.com/ronicayu/ronicayu.github.io/releases/download/murmur-v0.6.1-beta.1/Murmur-0.6.1-beta.1.dmg" length="33698813" type="application/x-apple-diskimage" sparkle:version="0.6.1beta1" sparkle:shortVersionString="0.6.1-beta.1" sparkle:edSignature="EVX51S16vxv5rSYggie6nGmNQgbRkp9HStquN1o35FmXgIyi2JdWtrsoLu09fKlvJD0OPGGBrqOvP1B/Pe2SAw=="></enclosure>
+      <enclosure url="https://github.com/ronicayu/ronicayu.github.io/releases/download/murmur-v0.6.1/Murmur-0.6.1.dmg" length="33706041" type="application/x-apple-diskimage" sparkle:version="0.6.1" sparkle:shortVersionString="0.6.1" sparkle:edSignature="m6by9xGMC3iCS7+KvDjdnmgl7MQQcGApzLWRbvR+dvj+CWrDKxQgczBkJ9sVHiQmrxMyzfCWOpBWwGGdPuc+AA=="></enclosure>
     </item>
     <item>
       <title>Murmur 0.6.0</title>
@@ -33,6 +32,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: k7l8sKuEdA3NEJ5tQPOZMDKczu6xHpNhiGxkeId6IvAWzEbn31cu8koGg6A49oAiJMEDGr3maFmjn0ZrjeWGCQ==
-length: 2838
+edSignature: EjelGZlR+UP1ca5Q6Q25z68Tj2IGzz6bNZOEPiJgMcaw21iM7DllZFzm20UCGPaWVRl6DwX7bwklcXTJB48dCA==
+length: 2759
 -->
